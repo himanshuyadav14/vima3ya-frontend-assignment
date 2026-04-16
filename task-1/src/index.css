@@ -1,0 +1,11 @@
+/* Keep this file as a tiny global reset; app styles live in `src/styles/app.css`. */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
